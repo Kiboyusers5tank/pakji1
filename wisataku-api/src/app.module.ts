@@ -1,7 +1,13 @@
-import { Module } from '@nestjs/common';
+﻿import { Module } from '@nestjs/common';
+import { PrismaModule } from './prisma/prisma.module';
 import { DestinasiModule } from './destinasi/destinasi.module';
+import { AuthModule } from './auth/auth.module';
 
 @Module({
-  imports: [DestinasiModule],
+  imports: [
+    PrismaModule,
+    DestinasiModule,
+    AuthModule,
+  ],
 })
 export class AppModule {}
